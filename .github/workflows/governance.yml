@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   governance:
-    uses: nvr-4km4l/technology-governance/.github/workflows/reusable-governance.yml@5f84703ae2cb570691bd890cfb426f00acc79c46
+    uses: nvr-4km4l/technology-governance/.github/workflows/reusable-governance.yml@bb7e74f9921a986e9578d529bed10631ef7d1495
     with:
       project_path: '.'
       project_type: 'frontend'
